@@ -57,8 +57,8 @@ Evaluated on completely unseen Indian speakers across 4 harmonized emotion class
 
 | Metric | Score |
 | :--- | :--- |
-| **Validation Macro F1-Score** | **`[93.04%]`** *(Update after running `evaluate.py`)* |
-| **Validation Accuracy** | **`[93%]`** *(Update after running `evaluate.py`)* |
+| **Validation Macro F1-Score** | **`[93.04%]`** |
+| **Validation Accuracy** | **`[93%]`** |
 | **ASR Model** | `Faster-Whisper (small)` (`INT8` CPU / `FP16` GPU) |
 
 ### Confusion Matrix
