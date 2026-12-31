@@ -103,6 +103,13 @@ IndicSER/
 git clone https://github.com/nikhil-1025/indic-ser-ai.git
 cd indic-ser-ai
 pip install -r requirements.txt
+```
+**Terminal-1: — Start FastAPI Server:**
+```bash
+uvicorn app.api:app --host 127.0.0.1 --port 8000
+```
+**Terminal 2 — Launch Streamlit Dashboard:(in the location /indic-ser-ai/)**
+```bash
 streamlit run app/ui.py
 ```
 
