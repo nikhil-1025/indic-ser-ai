@@ -60,7 +60,6 @@ Evaluated on completely unseen Indian speakers across 4 harmonized emotion class
 | **Validation Macro F1-Score** | **`[93.04%]`** *(Update after running `evaluate.py`)* |
 | **Validation Accuracy** | **`[93%]`** *(Update after running `evaluate.py`)* |
 | **ASR Model** | `Faster-Whisper (small)` (`INT8` CPU / `FP16` GPU) |
-| **End-to-End Inference Latency** | `< 1.2 seconds` per 4-second clip (CPU) |
 
 ### Confusion Matrix
 ![Confusion Matrix](checkpoints/confusion_matrix.png)
@@ -99,14 +98,22 @@ IndicSER/
 ---
 
 ## 🚀 Quickstart & Local Setup
+### **Option-A: using git clone**
+```bash
+git clone https://github.com/nikhil-1025/indic-ser-ai.git
+cd indic-ser-ai
+pip install -r requirements.txt
+streamlit run app/ui.py
+```
 
-### 1. Install Dependencies
+### **Option-B: retrain the models in your own system**
+#### 1. Install Dependencies
 ```bash
 cd IndicSER
 pip install -r requirements.txt
 ```
 
-### 2. Prepare Data & Train the Custom Model
+#### 2. Prepare Data & Train the Custom Model
 Place the downloaded **KAI** and **Mendeley** datasets inside `data/raw_kai/` and `data/mandeley_data/`, then run:
 ```bash
 python src/split_kai.py
@@ -116,7 +123,7 @@ python -m src/train.py
 python -m src/evaluation.py
 ```
 
-### 3. Run the FastAPI Backend & Streamlit UI
+#### 3. Run the FastAPI Backend & Streamlit UI
 
 Open two terminal windows from the project root:
 
