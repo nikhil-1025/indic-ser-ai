@@ -1,0 +1,12 @@
+data/raw_kai/
+data/kai_splits/
+data/mandeley_data/
+*.wav
+*.mp3
+
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.DS_Store
