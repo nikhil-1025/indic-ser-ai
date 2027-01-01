@@ -1,11 +1,11 @@
-# 🎙️ Indic Voice Sentiment & Call-Routing AI
+# 🎙️ Indic Sentiment and Emotion Recognition AI
 
 [![Python](https://shields.io)](https://python.org)
 [![PyTorch](https://shields.io)](https://pytorch.org)
 [![FastAPI](https://shields.io)](https://tiangolo.com)
 [![Streamlit](https://shields.io)](https://streamlit.io)
 
-An end-to-end **Multimodal Deep Learning Pipeline** designed to transcribe **Indian-accented English** speech, detect real-time vocal emotion using a **custom-built PyTorch neural network**, and automate priority call-center routing.
+An end-to-end **Multimodal Deep Learning Pipeline** designed to transcribe **Indian-accented English** speech, detect real-time vocal emotion using a **custom-built PyTorch neural network**.
 
 ---
 
