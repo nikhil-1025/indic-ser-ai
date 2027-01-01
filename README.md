@@ -84,8 +84,7 @@ IndicSER/
 │   ├── emotion_model.py       # Custom 2D-CNN + BiLSTM + Temporal Attention model
 │   ├── train.py               # Training loop with Class Weights & F1 checkpointing
 │   ├── evaluation.py          # Generates Classification Report & Confusion Matrix
-│   ├── asr_engine.py          # Faster-Whisper Indian English transcription wrapper
-│   └── router.py              # Multimodal business-logic call-routing engine
+│   └── asr_engine.py          # Faster-Whisper Indian English transcription wrapper 
 ├── app/
 │   ├── api.py                 # FastAPI asynchronous REST server
 │   └── ui.py                  # Streamlit live web dashboard
